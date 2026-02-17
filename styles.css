@@ -1,0 +1,132 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #e0f2fe, #f0f9ff);
+    color: #0f172a;
+    text-align: center;
+    padding: 22px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+header p {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.nav a {
+    color: #334155;
+    padding: 14px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s ease;
+    border-top: 1px solid #f1f5f9;
+}
+
+.nav a:hover {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* CONTENT CARD */
+.content {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+/* SIDEBAR CARD */
+.sidebar {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+/* HEADINGS */
+h2, h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+/* IMAGES */
+img {
+    width: 100%;
+    height: auto;
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #f1f5f9;
+    color: #475569;
+    text-align: center;
+    padding: 14px;
+    font-size: 14px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* DESKTOP VIEW */
+@media (min-width: 768px) {
+
+    .nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .nav a {
+        border: none;
+        padding: 16px 26px;
+    }
+
+    .container {
+        flex-direction: row;
+        max-width: 1100px;
+        margin: 25px auto;
+    }
+
+    .content {
+        width: 70%;
+    }
+
+    .sidebar {
+        width: 30%;
+    }
+}
